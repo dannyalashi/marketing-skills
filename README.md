@@ -1,6 +1,6 @@
 # Marketing skills for AI agents
 
-Ten marketing skills that teach an AI agent (Claude Code, Claude, or any agent that reads skill files) to do marketing work the way an experienced growth lead does it.
+Eleven marketing skills that teach an AI agent (Claude Code, Claude, or any agent that reads skill files) to do marketing work the way an experienced growth lead does it.
 
 Each skill is a short, plain-language playbook: what to ask first, the method, the shape of the answer, and the rules it must not break. They come from 15 years of growth and marketing work, 11 of them at Bank CIMB Niaga, and from taking three AI products to market solo.
 
@@ -13,6 +13,7 @@ Each skill is a short, plain-language playbook: what to ask first, the method, t
 | [partnership-pitch](skills/partnership-pitch/SKILL.md) | Plans a co-marketing, licensing or platform partnership and writes the pitch | You want a partner's audience, trust or distribution |
 | [seo-ai-search](skills/seo-ai-search/SKILL.md) | Makes a site easy for Google and AI assistants to read and cite | Improving search, or launching a site that needs to be found |
 | [short-video](skills/short-video/SKILL.md) | Plans Reels, TikTok and Shorts (hooks, script, shot list, creator brief) and edits them with an AI coding agent | You need video ads or content, and editing is the bottleneck |
+| [ai-video-production](skills/ai-video-production/SKILL.md) | Makes a finished video with AI: key frames in ChatGPT, motion in Google Flow, assembly with Claude Code, voice and sound from ElevenLabs | You want an ad or promo made with AI tools, start to finish |
 | [email-automation](skills/email-automation/SKILL.md) | Sets up email automation that stays safe: triggers, send rules and caps, consent, SPF, DKIM and DMARC, testing and monitoring | You want emails to run on their own without spamming or landing in spam |
 | [whatsapp-instagram](skills/whatsapp-instagram/SKILL.md) | Plans marketing and customer messaging on WhatsApp and Instagram: opt-in, templates, the 24-hour window, comment-to-DM, click-to-message ads | You sell or support customers in chat |
 | [whatsapp-ai-agent](skills/whatsapp-ai-agent/SKILL.md) | Designs an AI agent for WhatsApp that takes orders, bookings and payments, with owner commands, a person in the loop and low AI cost | You want an AI assistant answering customers on WhatsApp |
