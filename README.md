@@ -1,6 +1,6 @@
 # Marketing skills for AI agents
 
-Six marketing skills that teach an AI agent (Claude Code, Claude, or any agent that reads skill files) to do marketing work the way an experienced growth lead does it.
+Seven marketing skills that teach an AI agent (Claude Code, Claude, or any agent that reads skill files) to do marketing work the way an experienced growth lead does it.
 
 Each skill is a short, plain-language playbook: what to ask first, the method, the shape of the answer, and the rules it must not break. They come from 15 years of growth and marketing work, 11 of them at Bank CIMB Niaga, and from taking three AI products to market solo.
 
@@ -12,6 +12,7 @@ Each skill is a short, plain-language playbook: what to ask first, the method, t
 | [gtm-launch](skills/gtm-launch/SKILL.md) | Builds a go-to-market plan: positioning, first buyers, the first channel, pricing logic, the first 90 days | Launching a product or entering a new market |
 | [partnership-pitch](skills/partnership-pitch/SKILL.md) | Plans a co-marketing, licensing or platform partnership and writes the pitch | You want a partner's audience, trust or distribution |
 | [seo-ai-search](skills/seo-ai-search/SKILL.md) | Makes a site easy for Google and AI assistants to read and cite | Improving search, or launching a site that needs to be found |
+| [short-video](skills/short-video/SKILL.md) | Plans Reels, TikTok and Shorts (hooks, script, shot list, creator brief) and edits them with an AI coding agent | You need video ads or content, and editing is the bottleneck |
 
 ## What makes them different
 
