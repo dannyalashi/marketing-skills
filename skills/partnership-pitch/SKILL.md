@@ -42,4 +42,4 @@ Measurement         shared metrics, review date
 
 ## Where this comes from
 
-Entertainment licensing partnerships activated in schools across many cities; partnerships with e-commerce, super-app and telecom platforms; bancassurance partnerships across bank branches; and a platform where brands sign and run partnerships with artists.
+First-of-kind Marvel and Disney licensing partnerships for a bank's youth savings product, activated across 1,000+ schools in 20 cities; partnerships with Grab, Shopee and Gojek that grew branded search 59%+; bancassurance partnerships across 25+ bank branches; and a platform where brands sign and run partnerships with artists.

@@ -65,4 +65,4 @@ Tool          the recommended tool and why
 
 ## Where this comes from
 
-CRM and marketing automation for a bank's mobile app, web platform and e-money wallet; and email systems built into SaaS products: event-triggered lifecycle emails sent at 10:00 in each reader's time zone, once-only records, daily send caps, one-click unsubscribe, consent records and a domain set up with SPF, DKIM and DMARC.
+CRM and marketing automation for a bank's mobile app, web platform and e-money wallet, where active users grew from 4.5M to 5.2M; and email systems built into SaaS products: event-triggered lifecycle emails sent at 10:00 in each reader's time zone, once-only records, daily send caps, one-click unsubscribe, consent records and a domain set up with SPF, DKIM and DMARC.

@@ -54,4 +54,4 @@ Risks         what could make this fail, and what we do if it does
 
 ## Where this comes from
 
-Years running acquisition and growth at a large consumer bank, where each campaign was judged on customers who actually used the product and budget moved to what worked, and a creative and performance agency built from no clients.
+Eleven years running acquisition and growth at a large consumer bank, where the budget grew year on year because each campaign was judged on customers who actually used the product, and a creative and performance agency built from no clients.

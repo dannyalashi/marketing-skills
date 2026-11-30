@@ -46,4 +46,4 @@ Then each message: subject line or first line, body under 80 words, one button l
 
 ## Where this comes from
 
-Customer engagement and lifecycle work on a bank's mobile app, web platform and e-money wallet, and onboarding, nudge and win-back flows built into SaaS products.
+Customer engagement and lifecycle work on a bank's mobile app, web platform and e-money wallet, where active users grew from 4.5M to 5.2M and digital usage rose 40 to 50%, and onboarding, nudge and win-back flows built into SaaS products.
