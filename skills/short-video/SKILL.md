@@ -66,4 +66,4 @@ Metrics       watch-through, clicks, cost per customer, conversion
 
 ## Where this comes from
 
-Running a creative and digital advertising agency where creator, content and performance marketing brought 60%+ of revenue, with a team organised around paid advertising, the influencer economy (KOL, KOC, UGC, affiliate) and creative production, and where AI-assisted design and video held margins as the agency grew.
+Running a creative and digital advertising agency where creator, content and performance marketing were the main growth engine, with a team organised around paid advertising, the influencer economy (KOL, KOC, UGC, affiliate) and creative production, and where AI-assisted design and video held margins as the agency grew.

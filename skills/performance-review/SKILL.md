@@ -45,4 +45,4 @@ Next check    what to look at next week to confirm the call
 
 ## Where this comes from
 
-Weekly budget calls on a multi-million dollar, full-funnel budget across paid social, search and partner platforms, where money moved to whatever brought in customers who used the product.
+Weekly budget calls on a large, full-funnel budget across paid social, search and partner platforms, where money moved to whatever brought in customers who used the product.

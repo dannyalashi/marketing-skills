@@ -2,7 +2,7 @@
 
 Eleven marketing skills that teach an AI agent (Claude Code, Claude, or any agent that reads skill files) to do marketing work the way an experienced growth lead does it.
 
-Each skill is a short, plain-language playbook: what to ask first, the method, the shape of the answer, and the rules it must not break. They come from 15 years of growth and marketing work, 11 of them at Bank CIMB Niaga, and from taking three AI products to market solo.
+Each skill is a short, plain-language playbook: what to ask first, the method, the shape of the answer, and the rules it must not break. They come from 15 years of growth and marketing work in banking, an agency and startups, and from taking three AI products to market solo.
 
 | Skill | What it does | Use it when |
 | --- | --- | --- |

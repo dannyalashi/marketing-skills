@@ -48,4 +48,4 @@ Signals       working / unclear / stop, with numbers
 
 ## Where this comes from
 
-Launch and go-to-market for a bank's first fully digital savings product, scaled to 5M+ monthly web visitors at a 2% conversion rate; six years on a central bank working group shaping national adoption of a payment system; and three AI products taken from idea to market by one person.
+Launch and go-to-market for a fully digital consumer financial product; work with a central bank working group on national adoption of a payment system; and three AI products taken from idea to market by one person.
